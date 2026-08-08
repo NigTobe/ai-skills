@@ -1,0 +1,296 @@
+{
+  "version": "2.0.0",
+  "skill_count": 55,
+  "core_skills": [
+    "product-manager",
+    "technical-architect",
+    "project-planner",
+    "java-backend-engineer",
+    "flutter-architect",
+    "database-architect",
+    "api-architect",
+    "security-architect",
+    "test-engineer",
+    "release-manager",
+    "production-engineer",
+    "observability-engineer",
+    "ai-architect"
+  ],
+  "skills": [
+    {
+      "category": "00-orchestration",
+      "name": "product-manager",
+      "description": "将模糊产品想法转化为可评审、可开发、可测试的产品方案；用于新功能、PRD、版本规划、用户流程、业务规则和验收标准。"
+    },
+    {
+      "category": "00-orchestration",
+      "name": "project-planner",
+      "description": "把 PRD、技术方案和项目状态拆成适合 Codex 多任务窗口执行的 Task，定义顺序、依赖、范围、建议 Skill 和验收。"
+    },
+    {
+      "category": "00-orchestration",
+      "name": "technical-architect",
+      "description": "把已确认产品需求转化为可实施技术方案；覆盖现状、模块、数据、API、权限、事务、一致性、并发、性能、安全、可观测性、部署和风险。"
+    },
+    {
+      "category": "01-java-development",
+      "name": "exception-root-cause",
+      "description": "Trace Java/Spring exception chains to the most likely root cause. Use for stack traces, startup failures, classpath conflicts, serialization errors, and nested exceptions."
+    },
+    {
+      "category": "01-java-development",
+      "name": "java-backend-engineer",
+      "description": "在现有 Java/Spring 项目中按已确认需求和技术方案实现后端功能，强调复用、最小改动、事务、安全和测试。"
+    },
+    {
+      "category": "01-java-development",
+      "name": "java-code-review",
+      "description": "Review Java backend code for correctness, maintainability, concurrency, performance, security, and Spring/MyBatis usage. Use for PRs, git diffs, modules, or AI-generated Java code."
+    },
+    {
+      "category": "01-java-development",
+      "name": "java-performance-review",
+      "description": "Analyze Java application performance risks in code. Use for high CPU, allocation pressure, slow endpoints, large loops, excessive serialization, blocking I/O, or thread-pool issues."
+    },
+    {
+      "category": "01-java-development",
+      "name": "java-refactor",
+      "description": "Refactor Java code safely while preserving behavior. Use when code is complex, duplicated, tightly coupled, hard to test, or AI-generated code needs cleanup."
+    },
+    {
+      "category": "01-java-development",
+      "name": "jvm-troubleshooting",
+      "description": "Diagnose JVM memory, GC, thread, deadlock, CPU, OOM, and startup issues. Use with heap/GC/thread data or production symptoms."
+    },
+    {
+      "category": "02-spring",
+      "name": "spring-boot-review",
+      "description": "Review Spring Boot project structure, configuration, bean lifecycle, validation, async, scheduling, caching, observability, and production readiness."
+    },
+    {
+      "category": "02-spring",
+      "name": "spring-cloud-review",
+      "description": "Review Spring Cloud microservice integration including discovery, config, Feign, retries, timeouts, circuit breakers, gateways, and consistency."
+    },
+    {
+      "category": "02-spring",
+      "name": "spring-security-review",
+      "description": "Review Spring Security, JWT/session, RBAC, endpoint authorization, CORS/CSRF, password handling, token transport, and common API security issues."
+    },
+    {
+      "category": "02-spring",
+      "name": "spring-transaction-review",
+      "description": "Review Spring transaction boundaries and consistency. Use for @Transactional issues, rollback failures, self-invocation, distributed workflows, or DB consistency bugs."
+    },
+    {
+      "category": "03-database",
+      "name": "database-architect",
+      "description": "负责业务数据建模、归属、生命周期、索引、容量、归档、分区/分表时机和一致性策略。"
+    },
+    {
+      "category": "03-database",
+      "name": "database-schema-review",
+      "description": "Review relational schema design for keys, types, constraints, indexing, lifecycle fields, auditability, and future scale."
+    },
+    {
+      "category": "03-database",
+      "name": "mysql-index-review",
+      "description": "Review MySQL indexes against real query patterns. Use with CREATE TABLE, SQL, EXPLAIN, row counts, slow queries, or index proposals."
+    },
+    {
+      "category": "03-database",
+      "name": "sql-optimization",
+      "description": "Optimize SQL for latency, rows examined, memory/temp usage, and scalability. Use for slow SELECT/UPDATE/DELETE, joins, pagination, aggregations, and batch operations."
+    },
+    {
+      "category": "04-architecture",
+      "name": "high-concurrency-design",
+      "description": "Design/review high-concurrency Java systems around QPS, peak traffic, DB pressure, cache, queues, locks, rate limits and backpressure."
+    },
+    {
+      "category": "04-architecture",
+      "name": "microservice-design-review",
+      "description": "Review service boundaries, APIs/events, data ownership, coupling, deployments, and operational cost for microservice architectures."
+    },
+    {
+      "category": "04-architecture",
+      "name": "system-design-review",
+      "description": "Review a backend/system architecture for requirements fit, scalability, reliability, security, operability, cost, and evolution. Use for design docs and new systems."
+    },
+    {
+      "category": "05-api",
+      "name": "api-architect",
+      "description": "负责系统级 API 资源模型、契约一致性、版本兼容、错误码、分页、幂等、认证授权和内外部边界。"
+    },
+    {
+      "category": "05-api",
+      "name": "api-design-review",
+      "description": "Review REST/HTTP API design for resource modeling, methods, validation, errors, idempotency, pagination, versioning, security, and compatibility."
+    },
+    {
+      "category": "05-api",
+      "name": "api-document-generator",
+      "description": "从真实 Controller/DTO/OpenAPI 或已确认契约生成可用于研发和联调的 API 文档。"
+    },
+    {
+      "category": "05-api",
+      "name": "api-test-generator",
+      "description": "根据 API 契约生成接口测试矩阵、curl/Postman 示例和自动化测试建议，覆盖权限、边界和副作用。"
+    },
+    {
+      "category": "06-client",
+      "name": "flutter-architect",
+      "description": "负责 Flutter App 的目录、状态管理、网络层、路由、模型、缓存、上传、生命周期、性能和多端兼容设计。"
+    },
+    {
+      "category": "06-client",
+      "name": "flutter-feature-engineer",
+      "description": "按已确认产品和 Flutter 架构在现有项目中实现 Model、Service、状态、页面、Widget、路由和测试。"
+    },
+    {
+      "category": "06-client",
+      "name": "product-prototype-review",
+      "description": "Review app/web prototypes for information architecture, navigation, task flow, hierarchy, states, consistency and implementation feasibility."
+    },
+    {
+      "category": "07-security",
+      "name": "security-architect",
+      "description": "系统级安全架构评审，覆盖认证、授权、数据归属/IDOR、租户/relation 隔离、文件、WebSocket、Secret、第三方和隐私。"
+    },
+    {
+      "category": "08-testing",
+      "name": "test-engineer",
+      "description": "从需求、技术方案和实现生成完整测试策略，覆盖正常、异常、边界、权限、并发、接口、数据库、Flutter、真机和回归。"
+    },
+    {
+      "category": "09-integration",
+      "name": "file-storage-debug",
+      "description": "Diagnose object-storage and file upload/download issues across OSS/MinIO/S3-compatible systems."
+    },
+    {
+      "category": "09-integration",
+      "name": "ocr-integration-review",
+      "description": "Review OCR upload-recognition workflow for file validation, storage, OCR provider calls, result mapping, confidence/error handling, and security."
+    },
+    {
+      "category": "09-integration",
+      "name": "payment-integration-review",
+      "description": "Review payment/withdrawal/settlement integrations for signing, idempotency, callback verification, state machines, reconciliation and compensation."
+    },
+    {
+      "category": "09-integration",
+      "name": "redis-lock-review",
+      "description": "Review Redis distributed-lock usage for ownership, expiry, renewal, correctness, failure handling and idempotency."
+    },
+    {
+      "category": "09-integration",
+      "name": "third-party-api-review",
+      "description": "Review generic third-party API integrations for contracts, authentication, retries, rate limits, timeouts, idempotency and observability."
+    },
+    {
+      "category": "09-integration",
+      "name": "websocket-design-review",
+      "description": "Review WebSocket/IM connection, authentication, heartbeats, reconnect, ordering, deduplication, persistence and cluster fan-out design."
+    },
+    {
+      "category": "10-devops",
+      "name": "docker-release-check",
+      "description": "Review Dockerfile/docker-compose/container runtime configuration before release. Use for Spring Boot services and supporting infra."
+    },
+    {
+      "category": "10-devops",
+      "name": "kubernetes-review",
+      "description": "Review Kubernetes deployment/service/config/probe/resource/autoscaling patterns for Java services."
+    },
+    {
+      "category": "10-devops",
+      "name": "maven-debug",
+      "description": "Diagnose Maven dependency resolution, mirror/repository, plugin, JDK, IDE embedder, classpath and cached-failure problems."
+    },
+    {
+      "category": "10-devops",
+      "name": "nginx-review",
+      "description": "Review Nginx reverse proxy/static serving/TLS/WebSocket/upload/download configuration."
+    },
+    {
+      "category": "11-production",
+      "name": "incident-postmortem",
+      "description": "Create a blameless technical incident postmortem from logs, timeline, fixes, and impact."
+    },
+    {
+      "category": "11-production",
+      "name": "observability-engineer",
+      "description": "设计系统级日志、Trace、Metrics、业务指标、Dashboard 和告警，使故障可发现、可定位、可量化。"
+    },
+    {
+      "category": "11-production",
+      "name": "observability-review",
+      "description": "Review logs, metrics, traces, dashboards and alerts for a Java/Spring service."
+    },
+    {
+      "category": "11-production",
+      "name": "production-engineer",
+      "description": "生产故障总控，从客户端/网络/Nginx/容器/Spring/JVM/MySQL/Redis/对象存储/第三方端到端定位和恢复。"
+    },
+    {
+      "category": "11-production",
+      "name": "production-log-analysis",
+      "description": "Analyze production logs to locate root cause, affected request path, timeline, impact, and fix. Use with traceId, exceptions, latency logs, or distributed-service logs."
+    },
+    {
+      "category": "11-production",
+      "name": "release-manager",
+      "description": "发布总控：版本、Git diff、DB migration、配置/Secret、构建测试、部署、Smoke Test、监控、回滚和 GO/NO-GO。"
+    },
+    {
+      "category": "11-production",
+      "name": "release-readiness",
+      "description": "Perform production release readiness review across code, DB, config, migrations, dependencies, rollback, observability and operations."
+    },
+    {
+      "category": "12-ai-engineering",
+      "name": "agent-workflow-design",
+      "description": "Design/review an AI agent workflow with goals, tools, planning, state, memory, approval points, retries, cost and evaluation."
+    },
+    {
+      "category": "12-ai-engineering",
+      "name": "ai-architect",
+      "description": "AI 系统总架构：判断是否需要 LLM、RAG、Agent、MCP、Memory、Workflow，并设计模型、工具、数据、评测、成本、安全和降级。"
+    },
+    {
+      "category": "12-ai-engineering",
+      "name": "ai-evaluation-review",
+      "description": "Design evaluation for RAG/agents/LLM features using representative datasets, task metrics, regression tests and failure analysis."
+    },
+    {
+      "category": "12-ai-engineering",
+      "name": "mcp-server-review",
+      "description": "Review or design an MCP server for clear tool contracts, resource design, permissions, auth, errors, observability, and safe integration with agents."
+    },
+    {
+      "category": "12-ai-engineering",
+      "name": "prompt-workflow-review",
+      "description": "Review prompts and multi-step LLM instructions for clarity, constraints, tool use, context efficiency and testability."
+    },
+    {
+      "category": "12-ai-engineering",
+      "name": "rag-design-review",
+      "description": "Review RAG systems end to end: ingestion, parsing, chunking, embeddings, vector store, retrieval, reranking, context construction, citations and evaluation."
+    },
+    {
+      "category": "13-product",
+      "name": "requirement-analysis",
+      "description": "Turn a rough product requirement into clear scope, user stories, business rules, edge cases, API/data implications, and acceptance criteria."
+    },
+    {
+      "category": "99-meta",
+      "name": "skill-creator",
+      "description": "Create a reusable Agent Skill for a recurring workflow. Use when a task is repeated, has stable steps, strict outputs, or reusable quality checks."
+    },
+    {
+      "category": "99-meta",
+      "name": "skill-reviewer",
+      "description": "Review an existing SKILL.md for trigger quality, completeness, ambiguity, safety, modularity, and output consistency."
+    }
+  ]
+}

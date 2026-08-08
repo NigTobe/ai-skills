@@ -55,7 +55,7 @@ Review Spring Security, JWT/session, RBAC, endpoint authorization, CORS/CSRF, pa
 
 ## 输出格式
 
-默认输出 `{output}`，至少包含：
+默认输出结构化的评审/分析报告，至少包含：
 
 1. **结论摘要**：3-8 条最重要发现。
 2. **发现清单**：严重程度、位置/证据、原因、影响、修复建议。
